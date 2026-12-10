@@ -2,8 +2,8 @@
   {
     "horizon_trading_days":30,
     "model":"historical_bootstrap",
-    "mean_terminal_price":205.1696707564,
-    "median_terminal_price":201.3834287459,
+    "mean_terminal_price":204.9982009251,
+    "median_terminal_price":201.2151232531,
     "expected_return":0.0716619171,
     "prob_positive":0.623,
     "prob_negative":0.377,
@@ -14,15 +14,15 @@
     "prob_loss_gt_10pct":0.1617,
     "prob_loss_gt_20pct":0.0379,
     "price_percentiles":{
-      "5":156.1188415777,
-      "25":180.8673745374,
-      "50":201.3834287459,
-      "75":224.636544771,
-      "95":268.7286521614
+      "5":155.9883658046,
+      "25":180.7162152648,
+      "50":201.2151232531,
+      "75":224.4488055682,
+      "95":268.5040631348
     },
     "prediction_interval_90":[
-      156.1188415777,
-      268.7286521614
+      155.9883658046,
+      268.5040631348
     ],
     "var_95_terminal_return_loss":0.1845450819,
     "es_95_terminal_return_loss":0.2342668923,
@@ -32,15 +32,15 @@
       "95":0.2462556094
     },
     "prob_path_drawdown_gt_10pct":0.6255,
-    "two_share_median_value_inr":402.7668574919,
-    "two_share_median_pnl_after_fixed_cost_inr":19.8668635954,
+    "two_share_median_value_inr":402.4302465062,
+    "two_share_median_pnl_after_fixed_cost_inr":19.850259934,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"gbm_historical_drift",
-    "mean_terminal_price":204.6947381681,
-    "median_terminal_price":201.8245312521,
+    "mean_terminal_price":204.5236652601,
+    "median_terminal_price":201.6558571094,
     "expected_return":0.0691812036,
     "prob_positive":0.622,
     "prob_negative":0.378,
@@ -51,15 +51,15 @@
     "prob_loss_gt_10pct":0.1664,
     "prob_loss_gt_20pct":0.0461,
     "price_percentiles":{
-      "5":154.1174635628,
-      "25":180.3306164082,
-      "50":201.8245312521,
-      "75":225.65652835,
-      "95":266.3366997295
+      "5":153.9886604343,
+      "25":180.1799057293,
+      "50":201.6558571094,
+      "75":225.4679366995,
+      "95":266.1141097687
     },
     "prediction_interval_90":[
-      154.1174635628,
-      266.3366997295
+      153.9886604343,
+      266.1141097687
     ],
     "var_95_terminal_return_loss":0.1949988717,
     "es_95_terminal_return_loss":0.2452735678,
@@ -69,15 +69,15 @@
       "95":0.2572730489
     },
     "prob_path_drawdown_gt_10pct":0.7071,
-    "two_share_median_value_inr":403.6490625042,
-    "two_share_median_pnl_after_fixed_cost_inr":20.7490686077,
+    "two_share_median_value_inr":403.3117142188,
+    "two_share_median_pnl_after_fixed_cost_inr":20.7317276466,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"gbm_zero_drift",
-    "mean_terminal_price":191.4329380165,
-    "median_terminal_price":188.7486865914,
+    "mean_terminal_price":191.2729486114,
+    "median_terminal_price":188.5909405399,
     "expected_return":-0.0000891038,
     "prob_positive":0.4634,
     "prob_negative":0.5366,
@@ -88,15 +88,15 @@
     "prob_loss_gt_10pct":0.294,
     "prob_loss_gt_20pct":0.0996,
     "price_percentiles":{
-      "5":144.132473133,
-      "25":168.6473234354,
-      "50":188.7486865914,
-      "75":211.0366519005,
-      "95":249.081228893
+      "5":144.0120149251,
+      "25":168.5063770275,
+      "50":188.5909405399,
+      "75":210.8602787604,
+      "95":248.8730601313
     },
     "prediction_interval_90":[
-      144.132473133,
-      249.081228893
+      144.0120149251,
+      248.8730601313
     ],
     "var_95_terminal_return_loss":0.2471534321,
     "es_95_terminal_return_loss":0.294170922,
@@ -106,15 +106,15 @@
       "95":0.2935732142
     },
     "prob_path_drawdown_gt_10pct":0.8047,
-    "two_share_median_value_inr":377.4973731828,
-    "two_share_median_pnl_after_fixed_cost_inr":-5.4026207137,
+    "two_share_median_value_inr":377.1818810799,
+    "two_share_median_pnl_after_fixed_cost_inr":-5.3981054924,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"gbm_benchmark_drift",
-    "mean_terminal_price":194.1250338158,
-    "median_terminal_price":191.4008821077,
+    "mean_terminal_price":193.962794501,
+    "median_terminal_price":191.2409194932,
     "expected_return":0.0139725093,
     "prob_positive":0.4991,
     "prob_negative":0.5009,
@@ -125,15 +125,15 @@
     "prob_loss_gt_10pct":0.2655,
     "prob_loss_gt_20pct":0.0857,
     "price_percentiles":{
-      "5":146.1418075506,
-      "25":171.0092782935,
-      "50":191.4008821077,
-      "75":214.0116849609,
-      "95":252.6095154211
+      "5":146.0196700486,
+      "25":170.8663578902,
+      "50":191.2409194932,
+      "75":213.8328254473,
+      "95":252.3983979063
     },
     "prediction_interval_90":[
-      146.1418075506,
-      252.6095154211
+      146.0196700486,
+      252.3983979063
     ],
     "var_95_terminal_return_loss":0.2366580837,
     "es_95_terminal_return_loss":0.2843492435,
@@ -143,15 +143,15 @@
       "95":0.2856221836
     },
     "prob_path_drawdown_gt_10pct":0.7884,
-    "two_share_median_value_inr":382.8017642155,
-    "two_share_median_pnl_after_fixed_cost_inr":-0.098229681,
+    "two_share_median_value_inr":382.4818389864,
+    "two_share_median_pnl_after_fixed_cost_inr":-0.0981475859,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"block_bootstrap_5d",
-    "mean_terminal_price":205.377376442,
-    "median_terminal_price":200.1349817306,
+    "mean_terminal_price":205.2057330214,
+    "median_terminal_price":199.9677196229,
     "expected_return":0.0727468254,
     "prob_positive":0.6088,
     "prob_negative":0.3912,
@@ -162,15 +162,15 @@
     "prob_loss_gt_10pct":0.1688,
     "prob_loss_gt_20pct":0.0449,
     "price_percentiles":{
-      "5":154.359290508,
-      "25":180.1031163076,
-      "50":200.1349817306,
-      "75":224.7411043126,
-      "95":274.9367324709
+      "5":154.2302852734,
+      "25":179.9525957612,
+      "50":199.9677196229,
+      "75":224.5532777245,
+      "95":274.706955063
     },
     "prediction_interval_90":[
-      154.359290508,
-      274.9367324709
+      154.2302852734,
+      274.706955063
     ],
     "var_95_terminal_return_loss":0.193735738,
     "es_95_terminal_return_loss":0.2457448785,
@@ -180,15 +180,15 @@
       "95":0.264260092
     },
     "prob_path_drawdown_gt_10pct":0.6134,
-    "two_share_median_value_inr":400.2699634611,
-    "two_share_median_pnl_after_fixed_cost_inr":17.3699695646,
+    "two_share_median_value_inr":399.9354392459,
+    "two_share_median_pnl_after_fixed_cost_inr":17.3554526736,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"block_bootstrap_10d",
-    "mean_terminal_price":205.6346360121,
-    "median_terminal_price":199.8044991399,
+    "mean_terminal_price":205.4627775877,
+    "median_terminal_price":199.6375132319,
     "expected_return":0.0740905682,
     "prob_positive":0.6054,
     "prob_negative":0.3946,
@@ -199,15 +199,15 @@
     "prob_loss_gt_10pct":0.149,
     "prob_loss_gt_20pct":0.0432,
     "price_percentiles":{
-      "5":155.2429768572,
-      "25":180.9880096358,
-      "50":199.8044991399,
-      "75":223.5973813223,
-      "95":275.8361873928
+      "5":155.1132330849,
+      "25":180.8367495428,
+      "50":199.6375132319,
+      "75":223.4105105967,
+      "95":275.6056582686
     },
     "prediction_interval_90":[
-      155.2429768572,
-      275.8361873928
+      155.1132330849,
+      275.6056582686
     ],
     "var_95_terminal_return_loss":0.1891199826,
     "es_95_terminal_return_loss":0.2719050168,
@@ -217,15 +217,15 @@
       "95":0.2621636179
     },
     "prob_path_drawdown_gt_10pct":0.6031,
-    "two_share_median_value_inr":399.6089982797,
-    "two_share_median_pnl_after_fixed_cost_inr":16.7090043833,
+    "two_share_median_value_inr":399.2750264638,
+    "two_share_median_pnl_after_fixed_cost_inr":16.6950398916,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":30,
     "model":"block_bootstrap_20d",
-    "mean_terminal_price":206.3363605611,
-    "median_terminal_price":200.136669585,
+    "mean_terminal_price":206.1639156729,
+    "median_terminal_price":199.9694060667,
     "expected_return":0.0777558833,
     "prob_positive":0.6075,
     "prob_negative":0.3925,
@@ -236,15 +236,15 @@
     "prob_loss_gt_10pct":0.142,
     "prob_loss_gt_20pct":0.0381,
     "price_percentiles":{
-      "5":157.6878281558,
-      "25":181.11188579,
-      "50":200.136669585,
-      "75":223.9969079221,
-      "95":275.2302366475
+      "5":157.5560411076,
+      "25":180.960522168,
+      "50":199.9694060667,
+      "75":223.8097032935,
+      "95":275.0002139445
     },
     "prediction_interval_90":[
-      157.6878281558,
-      275.2302366475
+      157.5560411076,
+      275.0002139445
     ],
     "var_95_terminal_return_loss":0.1763498006,
     "es_95_terminal_return_loss":0.284771926,
@@ -254,15 +254,15 @@
       "95":0.270157604
     },
     "prob_path_drawdown_gt_10pct":0.6112,
-    "two_share_median_value_inr":400.2733391699,
-    "two_share_median_pnl_after_fixed_cost_inr":17.3733452734,
+    "two_share_median_value_inr":399.9388121335,
+    "two_share_median_pnl_after_fixed_cost_inr":17.3588255612,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"historical_bootstrap",
-    "mean_terminal_price":219.3189573747,
-    "median_terminal_price":212.2702128488,
+    "mean_terminal_price":219.1356623269,
+    "median_terminal_price":212.0928087644,
     "expected_return":0.145567829,
     "prob_positive":0.6675,
     "prob_negative":0.3325,
@@ -273,15 +273,15 @@
     "prob_loss_gt_10pct":0.1812,
     "prob_loss_gt_20pct":0.0753,
     "price_percentiles":{
-      "5":146.4731430194,
-      "25":181.579487304,
-      "50":212.2702128488,
-      "75":249.3930731464,
-      "95":316.0140102493
+      "5":146.3507286049,
+      "25":181.4277328856,
+      "50":212.0928087644,
+      "75":249.184643762,
+      "95":315.7499026509
     },
     "prediction_interval_90":[
-      146.4731430194,
-      316.0140102493
+      146.3507286049,
+      315.7499026509
     ],
     "var_95_terminal_return_loss":0.2349274205,
     "es_95_terminal_return_loss":0.2964234156,
@@ -291,15 +291,15 @@
       "95":0.3266642636
     },
     "prob_path_drawdown_gt_10pct":0.8807,
-    "two_share_median_value_inr":424.5404256976,
-    "two_share_median_pnl_after_fixed_cost_inr":41.6404318011,
+    "two_share_median_value_inr":424.1856175288,
+    "two_share_median_pnl_after_fixed_cost_inr":41.6056309565,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"gbm_historical_drift",
-    "mean_terminal_price":218.3129250977,
-    "median_terminal_price":212.7701066918,
+    "mean_terminal_price":218.1304708378,
+    "median_terminal_price":212.5922848229,
     "expected_return":0.1403130247,
     "prob_positive":0.6682,
     "prob_negative":0.3318,
@@ -310,15 +310,15 @@
     "prob_loss_gt_10pct":0.1853,
     "prob_loss_gt_20pct":0.0794,
     "price_percentiles":{
-      "5":145.6490647439,
-      "25":181.1364669951,
-      "50":212.7701066918,
-      "75":248.324159918,
-      "95":311.1582749753
+      "5":145.5273390499,
+      "25":180.9850828294,
+      "50":212.5922848229,
+      "75":248.116623874,
+      "95":310.8982255405
     },
     "prediction_interval_90":[
-      145.6490647439,
-      311.1582749753
+      145.5273390499,
+      310.8982255405
     ],
     "var_95_terminal_return_loss":0.2392318252,
     "es_95_terminal_return_loss":0.3056798484,
@@ -328,15 +328,15 @@
       "95":0.3404386586
     },
     "prob_path_drawdown_gt_10pct":0.9297,
-    "two_share_median_value_inr":425.5402133835,
-    "two_share_median_pnl_after_fixed_cost_inr":42.640219487,
+    "two_share_median_value_inr":425.1845696457,
+    "two_share_median_pnl_after_fixed_cost_inr":42.6045830734,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"gbm_zero_drift",
-    "mean_terminal_price":190.9411000136,
-    "median_terminal_price":186.0932338457,
+    "mean_terminal_price":190.7815216603,
+    "median_terminal_price":185.9377070795,
     "expected_return":-0.0026581193,
     "prob_positive":0.4507,
     "prob_negative":0.5493,
@@ -347,15 +347,15 @@
     "prob_loss_gt_10pct":0.3742,
     "prob_loss_gt_20pct":0.2065,
     "price_percentiles":{
-      "5":127.3877514385,
-      "25":158.4257837466,
-      "50":186.0932338457,
-      "75":217.1895605057,
-      "95":272.1456060173
+      "5":127.2812875729,
+      "25":158.2933799546,
+      "50":185.9377070795,
+      "75":217.0080450939,
+      "95":271.9181612835
     },
     "prediction_interval_90":[
-      127.3877514385,
-      272.1456060173
+      127.2812875729,
+      271.9181612835
     ],
     "var_95_terminal_return_loss":0.3346160696,
     "es_95_terminal_return_loss":0.3927329156,
@@ -365,15 +365,15 @@
       "95":0.398266419
     },
     "prob_path_drawdown_gt_10pct":0.9711,
-    "two_share_median_value_inr":372.1864676913,
-    "two_share_median_pnl_after_fixed_cost_inr":-10.7135262052,
+    "two_share_median_value_inr":371.875414159,
+    "two_share_median_pnl_after_fixed_cost_inr":-10.7045724133,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"gbm_benchmark_drift",
-    "mean_terminal_price":196.3490002501,
-    "median_terminal_price":191.3597450262,
+    "mean_terminal_price":196.1849022632,
+    "median_terminal_price":191.1998167918,
     "expected_return":0.0255889443,
     "prob_positive":0.499,
     "prob_negative":0.501,
@@ -384,15 +384,15 @@
     "prob_loss_gt_10pct":0.3329,
     "prob_loss_gt_20pct":0.1724,
     "price_percentiles":{
-      "5":130.9727999274,
-      "25":162.8986921678,
-      "50":191.3597450262,
-      "75":223.3500653459,
-      "95":279.8904479591
+      "5":130.8633398702,
+      "25":162.7625501583,
+      "50":191.1998167918,
+      "75":223.1634013137,
+      "95":279.6565305008
     },
     "prediction_interval_90":[
-      130.9727999274,
-      279.8904479591
+      130.8633398702,
+      279.6565305008
     ],
     "var_95_terminal_return_loss":0.3158903003,
     "es_95_terminal_return_loss":0.3756649659,
@@ -402,15 +402,15 @@
       "95":0.3868127209
     },
     "prob_path_drawdown_gt_10pct":0.9642,
-    "two_share_median_value_inr":382.7194900523,
-    "two_share_median_pnl_after_fixed_cost_inr":-0.1805038441,
+    "two_share_median_value_inr":382.3996335836,
+    "two_share_median_pnl_after_fixed_cost_inr":-0.1803529887,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"block_bootstrap_5d",
-    "mean_terminal_price":220.8408542227,
-    "median_terminal_price":212.539534817,
+    "mean_terminal_price":220.6562872549,
+    "median_terminal_price":212.3619056477,
     "expected_return":0.1535171467,
     "prob_positive":0.6669,
     "prob_negative":0.3331,
@@ -421,15 +421,15 @@
     "prob_loss_gt_10pct":0.1837,
     "prob_loss_gt_20pct":0.0795,
     "price_percentiles":{
-      "5":144.931454319,
-      "25":181.6221450549,
-      "50":212.539534817,
-      "75":251.1086454062,
-      "95":326.6433760955
+      "5":144.8103283654,
+      "25":181.4703549854,
+      "50":212.3619056477,
+      "75":250.8987822383,
+      "95":326.3703850419
     },
     "prediction_interval_90":[
-      144.931454319,
-      326.6433760955
+      144.8103283654,
+      326.3703850419
     ],
     "var_95_terminal_return_loss":0.2429801168,
     "es_95_terminal_return_loss":0.3113122322,
@@ -439,15 +439,15 @@
       "95":0.3375814991
     },
     "prob_path_drawdown_gt_10pct":0.8853,
-    "two_share_median_value_inr":425.079069634,
-    "two_share_median_pnl_after_fixed_cost_inr":42.1790757375,
+    "two_share_median_value_inr":424.7238112955,
+    "two_share_median_pnl_after_fixed_cost_inr":42.1438247232,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"block_bootstrap_10d",
-    "mean_terminal_price":220.8047795696,
-    "median_terminal_price":211.537264493,
+    "mean_terminal_price":220.6202427511,
+    "median_terminal_price":211.3604729676,
     "expected_return":0.1533287181,
     "prob_positive":0.6624,
     "prob_negative":0.3376,
@@ -458,15 +458,15 @@
     "prob_loss_gt_10pct":0.1862,
     "prob_loss_gt_20pct":0.0799,
     "price_percentiles":{
-      "5":144.1041179314,
-      "25":180.7063424038,
-      "50":211.537264493,
-      "75":248.7668316218,
-      "95":330.0573314486
+      "5":143.9836834213,
+      "25":180.5553177132,
+      "50":211.3604729676,
+      "75":248.5589256165,
+      "95":329.7814871938
     },
     "prediction_interval_90":[
-      144.1041179314,
-      330.0573314486
+      143.9836834213,
+      329.7814871938
     ],
     "var_95_terminal_return_loss":0.2473015397,
     "es_95_terminal_return_loss":0.3309680386,
@@ -476,15 +476,15 @@
       "95":0.366552485
     },
     "prob_path_drawdown_gt_10pct":0.8809,
-    "two_share_median_value_inr":423.0745289859,
-    "two_share_median_pnl_after_fixed_cost_inr":40.1745350894,
+    "two_share_median_value_inr":422.7209459352,
+    "two_share_median_pnl_after_fixed_cost_inr":40.1409593629,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":60,
     "model":"block_bootstrap_20d",
-    "mean_terminal_price":223.1411743598,
-    "median_terminal_price":211.4620928026,
+    "mean_terminal_price":222.9546849076,
+    "median_terminal_price":211.2853641017,
     "expected_return":0.1655323997,
     "prob_positive":0.6711,
     "prob_negative":0.3289,
@@ -495,15 +495,15 @@
     "prob_loss_gt_10pct":0.1757,
     "prob_loss_gt_20pct":0.0806,
     "price_percentiles":{
-      "5":141.4105771941,
-      "25":182.2651594379,
-      "50":211.4620928026,
-      "75":249.7321607156,
-      "95":346.1745812058
+      "5":141.2923938011,
+      "25":182.1128319715,
+      "50":211.2853641017,
+      "75":249.5234479399,
+      "95":345.8852670162
     },
     "prediction_interval_90":[
-      141.4105771941,
-      346.1745812058
+      141.2923938011,
+      345.8852670162
     ],
     "var_95_terminal_return_loss":0.2613707002,
     "es_95_terminal_return_loss":0.3734289116,
@@ -513,15 +513,15 @@
       "95":0.3742335179
     },
     "prob_path_drawdown_gt_10pct":0.8871,
-    "two_share_median_value_inr":422.9241856052,
-    "two_share_median_pnl_after_fixed_cost_inr":40.0241917087,
+    "two_share_median_value_inr":422.5707282034,
+    "two_share_median_pnl_after_fixed_cost_inr":39.9907416311,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"historical_bootstrap",
-    "mean_terminal_price":234.4398816045,
-    "median_terminal_price":223.3489295294,
+    "mean_terminal_price":234.2439492974,
+    "median_terminal_price":223.1622664465,
     "expected_return":0.2245488918,
     "prob_positive":0.7145,
     "prob_negative":0.2855,
@@ -532,15 +532,15 @@
     "prob_loss_gt_10pct":0.1761,
     "prob_loss_gt_20pct":0.0856,
     "price_percentiles":{
-      "5":141.7348012206,
-      "25":185.7046355672,
-      "50":223.3489295294,
-      "75":271.9706638111,
-      "95":362.2661978848
+      "5":141.6163468586,
+      "25":185.5494335707,
+      "50":223.1622664465,
+      "75":271.7433652846,
+      "95":361.9634351831
     },
     "prediction_interval_90":[
-      141.7348012206,
-      362.2661978848
+      141.6163468586,
+      361.9634351831
     ],
     "var_95_terminal_return_loss":0.2596771821,
     "es_95_terminal_return_loss":0.338425382,
@@ -550,15 +550,15 @@
       "95":0.3767777898
     },
     "prob_path_drawdown_gt_10pct":0.9628,
-    "two_share_median_value_inr":446.6978590589,
-    "two_share_median_pnl_after_fixed_cost_inr":63.7978651624,
+    "two_share_median_value_inr":446.3245328931,
+    "two_share_median_pnl_after_fixed_cost_inr":63.7445463208,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"gbm_historical_drift",
-    "mean_terminal_price":233.5230521447,
-    "median_terminal_price":223.9502728387,
+    "mean_terminal_price":233.3278860745,
+    "median_terminal_price":223.7631071852,
     "expected_return":0.2197600202,
     "prob_positive":0.714,
     "prob_negative":0.286,
@@ -569,15 +569,15 @@
     "prob_loss_gt_10pct":0.1777,
     "prob_loss_gt_20pct":0.0922,
     "price_percentiles":{
-      "5":140.6432907239,
-      "25":185.4735877447,
-      "50":223.9502728387,
-      "75":271.2113740846,
-      "95":358.8406814755
+      "5":140.525748588,
+      "25":185.3185788455,
+      "50":223.7631071852,
+      "75":270.9847101319,
+      "95":358.5407816371
     },
     "prediction_interval_90":[
-      140.6432907239,
-      358.8406814755
+      140.525748588,
+      358.5407816371
     ],
     "var_95_terminal_return_loss":0.2653784645,
     "es_95_terminal_return_loss":0.3459774166,
@@ -587,15 +587,15 @@
       "95":0.3928964326
     },
     "prob_path_drawdown_gt_10pct":0.981,
-    "two_share_median_value_inr":447.9005456774,
-    "two_share_median_pnl_after_fixed_cost_inr":65.0005517809,
+    "two_share_median_value_inr":447.5262143705,
+    "two_share_median_pnl_after_fixed_cost_inr":64.9462277982,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"gbm_zero_drift",
-    "mean_terminal_price":191.0115881931,
-    "median_terminal_price":183.1814756545,
+    "mean_terminal_price":190.8519509296,
+    "median_terminal_price":183.02838238,
     "expected_return":-0.0022899387,
     "prob_positive":0.4392,
     "prob_negative":0.5608,
@@ -606,15 +606,15 @@
     "prob_loss_gt_10pct":0.416,
     "prob_loss_gt_20pct":0.2611,
     "price_percentiles":{
-      "5":115.0400274541,
-      "25":151.709239142,
-      "50":183.1814756545,
-      "75":221.8389783114,
-      "95":293.5158985267
+      "5":114.9438831554,
+      "25":151.5824486785,
+      "50":183.02838238,
+      "75":221.6535771649,
+      "95":293.270593646
     },
     "prediction_interval_90":[
-      115.0400274541,
-      293.5158985267
+      114.9438831554,
+      293.270593646
     ],
     "var_95_terminal_return_loss":0.3991118867,
     "es_95_terminal_return_loss":0.4650382854,
@@ -624,15 +624,15 @@
       "95":0.4736700577
     },
     "prob_path_drawdown_gt_10pct":0.9946,
-    "two_share_median_value_inr":366.362951309,
-    "two_share_median_pnl_after_fixed_cost_inr":-16.5370425875,
+    "two_share_median_value_inr":366.05676476,
+    "two_share_median_pnl_after_fixed_cost_inr":-16.5232218123,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"gbm_benchmark_drift",
-    "mean_terminal_price":199.1837905517,
-    "median_terminal_price":191.0122747774,
+    "mean_terminal_price":199.0173233988,
+    "median_terminal_price":190.8526369401,
     "expected_return":0.0403958931,
     "prob_positive":0.4956,
     "prob_negative":0.5044,
@@ -643,15 +643,15 @@
     "prob_loss_gt_10pct":0.3564,
     "prob_loss_gt_20pct":0.216,
     "price_percentiles":{
-      "5":119.9352939925,
-      "25":158.1825775674,
-      "50":191.0122747774,
-      "75":231.3402527868,
-      "95":306.1217225797
+      "5":119.835058492,
+      "25":158.0503770341,
+      "50":190.8526369401,
+      "75":231.1469109835,
+      "95":305.8658824259
     },
     "prediction_interval_90":[
-      119.9352939925,
-      306.1217225797
+      119.835058492,
+      305.8658824259
     ],
     "var_95_terminal_return_loss":0.3735424607,
     "es_95_terminal_return_loss":0.4422993654,
@@ -661,15 +661,15 @@
       "95":0.4575589635
     },
     "prob_path_drawdown_gt_10pct":0.9934,
-    "two_share_median_value_inr":382.0245495549,
-    "two_share_median_pnl_after_fixed_cost_inr":-0.8754443416,
+    "two_share_median_value_inr":381.7052738802,
+    "two_share_median_pnl_after_fixed_cost_inr":-0.8747126921,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"block_bootstrap_5d",
-    "mean_terminal_price":236.6676376587,
-    "median_terminal_price":223.5549685103,
+    "mean_terminal_price":236.4698435123,
+    "median_terminal_price":223.368133231,
     "expected_return":0.2361851211,
     "prob_positive":0.6991,
     "prob_negative":0.3009,
@@ -680,15 +680,15 @@
     "prob_loss_gt_10pct":0.1822,
     "prob_loss_gt_20pct":0.0952,
     "price_percentiles":{
-      "5":139.8598428099,
-      "25":183.18570667,
-      "50":223.5549685103,
-      "75":275.3663576055,
-      "95":379.532977674
+      "5":139.7429554378,
+      "25":183.0326098595,
+      "50":223.368133231,
+      "75":275.1362211399,
+      "95":379.2157843218
     },
     "prediction_interval_90":[
-      139.8598428099,
-      379.532977674
+      139.7429554378,
+      379.2157843218
     ],
     "var_95_terminal_return_loss":0.2694706449,
     "es_95_terminal_return_loss":0.3480814762,
@@ -698,15 +698,15 @@
       "95":0.394010999
     },
     "prob_path_drawdown_gt_10pct":0.9639,
-    "two_share_median_value_inr":447.1099370206,
-    "two_share_median_pnl_after_fixed_cost_inr":64.2099431241,
+    "two_share_median_value_inr":446.7362664621,
+    "two_share_median_pnl_after_fixed_cost_inr":64.1562798898,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"block_bootstrap_10d",
-    "mean_terminal_price":237.7935545027,
-    "median_terminal_price":224.1249185188,
+    "mean_terminal_price":237.5948193752,
+    "median_terminal_price":223.9376069058,
     "expected_return":0.242066118,
     "prob_positive":0.7055,
     "prob_negative":0.2945,
@@ -717,15 +717,15 @@
     "prob_loss_gt_10pct":0.1854,
     "prob_loss_gt_20pct":0.0985,
     "price_percentiles":{
-      "5":137.4564002775,
-      "25":184.044675874,
-      "50":224.1249185188,
-      "75":275.6375469683,
-      "95":383.7565099278
+      "5":137.341521574,
+      "25":183.8908611829,
+      "50":223.9376069058,
+      "75":275.4071838571,
+      "95":383.4357867734
     },
     "prediction_interval_90":[
-      137.4564002775,
-      383.7565099278
+      137.341521574,
+      383.4357867734
     ],
     "var_95_terminal_return_loss":0.2820245366,
     "es_95_terminal_return_loss":0.3669457645,
@@ -735,15 +735,15 @@
       "95":0.4209360407
     },
     "prob_path_drawdown_gt_10pct":0.9634,
-    "two_share_median_value_inr":448.2498370376,
-    "two_share_median_pnl_after_fixed_cost_inr":65.3498431411,
+    "two_share_median_value_inr":447.8752138116,
+    "two_share_median_pnl_after_fixed_cost_inr":65.2952272393,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   },
   {
     "horizon_trading_days":90,
     "model":"block_bootstrap_20d",
-    "mean_terminal_price":240.0036817412,
-    "median_terminal_price":223.8016238034,
+    "mean_terminal_price":239.8030995077,
+    "median_terminal_price":223.6145823829,
     "expected_return":0.2536102667,
     "prob_positive":0.7044,
     "prob_negative":0.2956,
@@ -754,15 +754,15 @@
     "prob_loss_gt_10pct":0.1825,
     "prob_loss_gt_20pct":0.0982,
     "price_percentiles":{
-      "5":134.0037688057,
-      "25":183.8769805491,
-      "50":223.8016238034,
-      "75":277.2919003374,
-      "95":396.1353972344
+      "5":133.8917756269,
+      "25":183.7233060089,
+      "50":223.6145823829,
+      "75":277.0601546063,
+      "95":395.8043284684
     },
     "prediction_interval_90":[
-      134.0037688057,
-      396.1353972344
+      133.8917756269,
+      395.8043284684
     ],
     "var_95_terminal_return_loss":0.3000586527,
     "es_95_terminal_return_loss":0.4064632247,
@@ -772,8 +772,8 @@
       "95":0.4574940457
     },
     "prob_path_drawdown_gt_10pct":0.97,
-    "two_share_median_value_inr":447.6032476069,
-    "two_share_median_pnl_after_fixed_cost_inr":64.7032537104,
+    "two_share_median_value_inr":447.2291647657,
+    "two_share_median_pnl_after_fixed_cost_inr":64.6491781935,
     "fixed_cost_assumption_inr_per_share_per_side":0.0
   }
 ]
