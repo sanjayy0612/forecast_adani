@@ -1,4 +1,4 @@
-# Quantitative research report: ADANIPOWER.NS
+# Adani Power investment analysis: ADANIPOWER.NS
 
 ## Data and historical observations
 

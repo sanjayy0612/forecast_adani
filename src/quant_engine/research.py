@@ -151,7 +151,7 @@ def run(config_path: str = "configs/adani_power.yaml") -> Path:
     _write_charts(report_dir, adj, returns, vol_frame, relative, forecast, wf_summary,
                   close.iloc[-1], settings)
     lines = [
-        f"# Quantitative research report: {ticker}", "",
+        f"# Adani Power investment analysis: {ticker}", "",
         "## Data and historical observations", "",
         f"- Provider: Yahoo Finance via yfinance; observations: {len(data)}.",
         f"- Completed-session period: {complete.index.min().date()} to {complete.index.max().date()}; source retrieval: {manifest.get('retrieved_at_utc', 'not recorded')} UTC.",

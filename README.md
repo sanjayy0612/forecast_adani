@@ -1,7 +1,10 @@
-# Quantitative Investment Research Engine
+# Adani Power Investment Analysis
 
-An interpretable, reproducible research system for listed equities. It is for
-investment analysis and historical evaluation, not automated trading.
+A reproducible Python research project to assess whether buying two shares of
+Adani Power is reasonable. It combines historical price and risk metrics,
+Monte Carlo scenarios, walk-forward checks, and selected company disclosures.
+The code supports this investment question; it is not a finished, general-
+purpose investment platform or an automated trading system.
 
 ## Run the Adani Power research
 
