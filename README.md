@@ -3,14 +3,71 @@
 An interpretable, reproducible research system for listed equities. It is for
 investment analysis and historical evaluation, not automated trading.
 
-## Phase 1: market data
+## Run the Adani Power research
 
-The initial configuration is `configs/adani_power.yaml`. Install the locked
-environment with `uv sync --locked --extra dev`, then run:
+Install the locked environment once:
+
+```sh
+uv sync --locked --extra dev
+```
+
+Download and validate five years of daily prices for Adani Power, Nifty 50,
+Nifty Energy, and the configured peer companies:
 
 ```sh
 uv run --locked quant-engine --config configs/adani_power.yaml
 ```
+
+To bypass the local cache and request fresh provider data, add `--force`:
+
+```sh
+uv run --locked quant-engine --config configs/adani_power.yaml --force
+```
+
+Run Monte Carlo forecasts and walk-forward evaluation on the validated files:
+
+```sh
+uv run --locked quant-research --config configs/adani_power.yaml
+```
+
+The report, CSV summaries, and charts are written to `reports/ADANIPOWER.NS/`.
+To rerun analysis from cached/processed data, run `quant-research`; it does not
+download data itself.
+
+## Change the research parameters
+
+Edit `configs/adani_power.yaml`, then pass that file to both commands. For
+example, these settings control the number of shares, forecast horizons,
+simulation count, walk-forward windows, and random seed:
+
+```yaml
+research:
+  quantity: 2
+  horizons: [30, 60, 90]
+  simulation_count: 10000
+  walk_forward_simulations: 500
+  estimation_windows: [126, 252, 504]
+  block_lengths: [5, 10, 20]
+  random_seed: 42
+```
+
+To research another NSE-listed equity, change `instruments.target` to its
+Yahoo Finance symbol (for example, `TCS.NS`). Change `benchmark`, `sector`,
+and `peers` as needed. Keep the target and benchmark aligned with the research
+question. Use a separate config filename when you want to preserve the Adani
+Power settings, then pass it with `--config path/to/your_config.yaml`.
+
+## Run checks
+
+```sh
+uv run --locked python -m pytest
+uv run --locked ruff check .
+```
+
+The tests use synthetic fixtures for controlled checks; they do not produce
+or replace market research results.
+
+## Data handling
 
 The acquisition layer uses yfinance with `auto_adjust: false`, preserving
 Yahoo's `Close` and `Adj Close` fields, volume, dividends, and stock splits.
@@ -23,4 +80,7 @@ review; they are not deleted or explained without evidence.
 
 Yahoo Finance is not an exchange-authoritative source. Do not interpret
 provider availability as evidence that a security has complete or correct
-market data. Phase details and acceptance criteria are in `PLAN.md`.
+market data. An unfinished current-session candle is flagged and excluded
+from historical estimation and walk-forward scoring. See `PLAN.md` for
+milestones and `RESULTS.md` for the latest recorded research run and its
+limitations.
