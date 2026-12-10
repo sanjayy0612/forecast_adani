@@ -1,0 +1,1 @@
+"""Vectorized price path models."""

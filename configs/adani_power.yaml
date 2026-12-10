@@ -1,0 +1,32 @@
+project:
+  name: adani-power-research
+  currency: INR
+  timezone: Asia/Kolkata
+  random_seed: 42
+data:
+  period: 5y
+  interval: 1d
+  auto_adjust: false
+  actions: true
+  retry_count: 3
+  retry_delay_seconds: 2
+  cache_dir: data/cache
+  raw_dir: data/raw
+  processed_dir: data/processed
+instruments:
+  target: ADANIPOWER.NS
+  benchmark: ^NSEI
+  sector: ^CNXENERGY
+  peers:
+    - NTPC.NS
+    - TATAPOWER.NS
+    - JSWENERGY.NS
+research:
+  quantity: 2
+  horizons: [30, 60, 90]
+  simulation_count: 10000
+  walk_forward_simulations: 500
+  estimation_windows: [126, 252, 504]
+  block_lengths: [5, 10, 20]
+  transaction_cost_per_share_per_side_inr: 0.0
+  random_seed: 42
