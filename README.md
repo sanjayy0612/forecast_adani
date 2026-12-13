@@ -3,16 +3,45 @@
 A reproducible Python research project to assess whether buying two shares of
 Adani Power is reasonable. It combines historical price and risk metrics,
 Monte Carlo scenarios, walk-forward checks, and selected company disclosures.
-The code supports this investment question; it is not a finished, general-
-purpose investment platform or an automated trading system.
 
-## Run the Adani Power research
+## Open the dashboard
 
-Install the locked environment once:
+Clone or download this repository and open
+[`dashboard/index.html`](dashboard/index.html) in your browser. The bundled
+snapshot works offline. Choose a model and a 30-, 60-, or 90-session horizon,
+then inspect how historical forecasts compared with actual outcomes. The data
+audit also includes drawdown, benchmark comparisons, and an EPS sensitivity
+calculator.
+
+The December 11 audit used **1,235 completed sessions** through December 10,
+2026 and a **₹189.50** starting close. The three 90-session scenarios featured
+in the audit had median prices of **₹181.31 to ₹220.55**. The small backtest
+sample and sensitivity to model assumptions left the buy case inconclusive.
+See the [second-pass audit](docs/adani-audit-2026-12-11.md) for the results
+and calculation fixes.
+
+## Refresh the dashboard
+
+Install the locked Python environment once:
 
 ```sh
 uv sync --locked --extra dev
 ```
+
+Run these commands from the repository root to refresh the offline dashboard
+after installing the locked environment:
+
+```sh
+uv run --locked quant-engine --config configs/adani_power.yaml --force
+uv run --locked python dashboard/build.py
+```
+
+Open `dashboard/index.html` again after rebuilding. The frontend reads the
+generated `dashboard/snapshot.js` and works locally without a server. Its
+controls select precomputed results. The Markdown report under
+`reports/ADANIPOWER.NS/` preserves the earlier December 10 run.
+
+## Generate the research report
 
 Download and validate five years of daily prices for Adani Power, Nifty 50,
 Nifty Energy, and the configured peer companies:

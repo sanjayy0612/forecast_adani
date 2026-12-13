@@ -13,13 +13,22 @@ def summarize_paths(paths: np.ndarray, *, quantity: int = 2, confidence: float =
     empirical worst (1-confidence) tail. Max drawdown is path-dependent.
     """
     p = np.asarray(paths, dtype=float)
-    if p.ndim != 2 or p.shape[1] < 2 or np.any(p <= 0):
+    if p.ndim != 2 or not len(p) or p.shape[1] < 2 or not np.isfinite(p).all() or np.any(p <= 0):
         raise ValueError("paths must be a positive (simulations, time) array")
+    if not 0 < confidence < 1:
+        raise ValueError("confidence must be between zero and one")
     spot, end = p[0, 0], p[:, -1]
     ret = end / spot - 1
     loss = -ret
     var = float(np.quantile(loss, confidence))
-    es = float(loss[loss >= var].mean())
+    # Average exactly the requested tail mass, including fractional boundary weight.
+    tail_size = min(len(loss), (1 - confidence) * len(loss))
+    whole = int(tail_size)
+    ordered = np.sort(loss)[::-1]
+    tail_sum = ordered[:whole].sum()
+    if whole < len(loss):
+        tail_sum += (tail_size - whole) * ordered[whole]
+    es = float(tail_sum / tail_size)
     running_max = np.maximum.accumulate(p, axis=1)
     drawdown = p / running_max - 1
     max_dd = -drawdown.min(axis=1)

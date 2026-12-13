@@ -41,3 +41,21 @@ def test_walk_forward_never_uses_future_prices_for_fit():
     assert len(scored) > 0
     assert (scored["target_date"] > scored["origin"]).all()
     assert (scored["target_date"] <= close.index[-1]).all()
+
+
+def test_expected_shortfall_uses_fractional_tail_mass_when_losses_tie():
+    paths = np.array([[100, 60], [100, 80], [100, 80], [100, 100]])
+    metrics = summarize_paths(paths, confidence=0.625)
+    assert np.isclose(metrics["var_95_terminal_return_loss"], 0.2)
+    assert np.isclose(metrics["es_95_terminal_return_loss"], (0.4 + 0.5 * 0.2) / 1.5)
+
+
+def test_common_origins_and_flat_direction_baseline():
+    dates = pd.date_range("2025-01-01", periods=61)
+    price = pd.Series(np.linspace(100, 40, len(dates)), index=dates)
+    rows = walk_forward(price, horizons=(5,), windows=(6, 10), n_sims=20,
+                        block_lengths=(2,), common_origins=True)
+    flat = rows[rows.model == "no_change"]
+    assert not flat.direction_correct.any()
+    assert flat[flat.window == 6].origin.tolist() == flat[flat.window == 10].origin.tolist()
+    assert {"historical_mean", "historical_empirical"} <= set(rows.model)

@@ -1,5 +1,9 @@
 # Research Results and Execution Log
 
+The [11 December data and metric audit](docs/adani-audit-2026-12-11.md)
+covers the refreshed completed-session snapshot and interactive dashboard.
+The earlier intraday experiment is recorded below.
+
 ## Phase 1 — data acquisition and initial quantitative research (2026-12-10)
 
 - Environment: macOS, Python 3.13.5; NumPy, pandas, yfinance, PyArrow, and PyYAML import successfully.

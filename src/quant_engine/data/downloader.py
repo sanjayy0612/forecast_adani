@@ -36,11 +36,10 @@ def fetch_ticker(ticker: str, *, period: str = "5y", interval: str = "1d",
     source = "yfinance"
     retrieved_at = datetime.now(UTC).isoformat()
     cache_metadata = cache.with_suffix(".json")
-    cache_used = cache.exists() and not force
+    cache_used = cache.exists() and cache_metadata.exists() and not force
     if cache_used:
         raw = pd.read_parquet(cache)
-        if cache_metadata.exists():
-            retrieved_at = json.loads(cache_metadata.read_text()).get("retrieved_at_utc", retrieved_at)
+        retrieved_at = json.loads(cache_metadata.read_text())["retrieved_at_utc"]
     else:
         last_error = None
         raw = pd.DataFrame()
@@ -65,7 +64,8 @@ def fetch_ticker(ticker: str, *, period: str = "5y", interval: str = "1d",
     # Validation fails so incomplete corporate-action coverage is visible.
     processed, quality = validate_bars(raw)
     # Yahoo may expose today's still-forming daily candle. Mark it explicitly.
-    now_ist = datetime.now(ZoneInfo("Asia/Kolkata"))
+    # Judge the bar at retrieval time, including when a cached snapshot is replayed.
+    now_ist = datetime.fromisoformat(retrieved_at).astimezone(ZoneInfo("Asia/Kolkata"))
     processed["flag_incomplete_session"] = False
     if interval == "1d" and processed.index[-1].date() == now_ist.date() and now_ist.time() < datetime_time(15, 30):
         processed.iloc[-1, processed.columns.get_loc("flag_incomplete_session")] = True

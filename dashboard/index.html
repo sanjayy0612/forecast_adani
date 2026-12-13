@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adani Power | Investment Research</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="snapshot.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div><strong>Adani Power Research</strong><span>NSE · ADANIPOWER</span></div>
+<nav aria-label="Sections"><a href="#projection">Projection</a><a href="#backtest">Backtest</a><a href="#audit">Data audit</a></nav></header>
+<main>
+<section class="hero">
+<p class="eyebrow">SINGLE-STOCK RESEARCH</p>
+<h1>Adani Power</h1>
+<p class="intro">Explore the range of possible prices and compare those forecasts with what actually happened in past trading sessions.</p>
+<p id="source" class="source">Loading market snapshot…</p>
+<div class="metrics" id="headline"></div>
+</section>
+
+<section id="projection">
+<div class="section-title"><div><p class="eyebrow">MONTE CARLO</p><h2>Price projection</h2></div>
+<div class="controls"><label>Trading sessions <select id="horizon"></select></label><label>Model <select id="model"></select></label></div></div>
+<div class="panel">
+<div class="chart-head"><strong>Simulated price over time</strong><span>INR per share</span></div>
+<div id="fan" class="chart"></div>
+<div class="legend"><span class="outer">5th–95th percentile</span><span class="inner">25th–75th percentile</span><span class="median">Median</span></div>
+</div>
+<div class="metrics" id="projectStats" aria-live="polite"></div>
+<details class="panel"><summary>All forecast metrics and model comparison</summary><div id="forecastTable" class="table"></div><div id="extraRisk"></div></details>
+<p class="note" id="assumptions"></p>
+</section>
+
+<section id="backtest">
+<div class="section-title"><div><p class="eyebrow">WALK-FORWARD VALIDATION</p><h2>Forecast backtest</h2></div>
+<div class="controls"><label>Trading sessions <select id="testHorizon"></select></label><label>Fit window <select id="window"></select></label><label>Chart model <select id="testModel"></select></label></div></div>
+<p class="note" id="protocol"></p>
+<div class="panel">
+<div class="chart-head"><strong>Forecast interval vs. actual closing outcome</strong><span>Adjusted INR per share</span></div>
+<div id="testChart" class="chart"></div>
+<div class="legend"><span class="interval">90% interval</span><span class="median">Forecast median</span><span class="actual">Actual outcome</span></div>
+</div>
+<div class="panel table" id="scores"></div>
+<details class="panel"><summary>Inspect individual forecasts</summary><div id="origins" class="table"></div></details>
+</section>
+
+<section id="audit">
+<div class="section-title"><div><p class="eyebrow">HISTORICAL EVIDENCE</p><h2>Data and metric audit</h2></div>
+<div class="controls"><label>History view <select id="historyMode"><option value="price">Adjusted close &amp; moving averages</option><option value="drawdown">Drawdown</option><option value="vol">Rolling volatility</option></select></label></div></div>
+<div class="panel"><div id="history" class="chart"></div><div id="historyLegend" class="legend"></div></div>
+<div class="metrics" id="diagnostics"></div>
+<div class="panel table" id="references"></div>
+<details class="panel"><summary>Unusual volume, returns and corporate actions</summary><div id="events" class="table"></div></details>
+<div class="panel narrative">
+<h3>Valuation and limitations</h3>
+<p>Trailing earnings per share of ₹9.44 is derived from FY26 EPS ₹6.62, less H1 FY26 EPS ₹3.26, plus H1 FY27 EPS ₹6.08. The filing reported material prior-period revenue recognition. <a href="https://archives.nseindia.com/corporate/ADANIPOWER_23102026143517_APLoutcomeBM23102026final.pdf">NSE filing, 23 October 2026</a>.</p>
+<label>EPS scenario (₹) <input type="number" id="eps" value="9.44" min="0.01" step="0.01"></label>
+<output id="pe"></output>
+<p>Scenarios depend on their return assumptions. Walk-forward scores are exploratory and cover adjusted-price outcomes. Brokerage, taxes, trade execution, peer valuation and a separate untouched test period are outside this dashboard.</p>
+</div>
+</section>
+</main>
+<footer>Adani Power Investment Analysis · Yahoo Finance snapshot via yfinance</footer>
+</body>
+</html>
