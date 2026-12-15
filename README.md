@@ -20,6 +20,21 @@ sample and sensitivity to model assumptions left the buy case inconclusive.
 See the [second-pass audit](docs/adani-audit-2026-12-11.md) for the results
 and calculation fixes.
 
+## Calibration and market stress
+
+The dashboard build exports [probability calibration](reports/ADANIPOWER.NS/probability_calibration.csv)
+and [forecast regime scores](reports/ADANIPOWER.NS/forecast_regimes.csv).
+Calibration compares predicted gain probabilities with observed gain rates.
+Regime scores show directional accuracy, Brier score, interval coverage, and
+CRPS for all forecast dates and for dates following price declines or high
+volatility. Regimes use data available at each forecast date.
+
+In the 90-session backtest with a 252-session fit window, five historical
+bootstrap forecasts in the 60–80% gain-probability bin averaged **72.8%**.
+Two of the five outcomes rose. The same backtest had three dates after a
+decline and two after high volatility, which limits what can be inferred
+about performance under stress.
+
 ## Refresh the dashboard
 
 Install the locked Python environment once:

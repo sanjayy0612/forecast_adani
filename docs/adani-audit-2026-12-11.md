@@ -41,3 +41,11 @@ For the 252-session fit and 90-session horizon, Nifty-informed GBM had CRPS **â‚
 ## Open work
 
 Verify complete session coverage against the exchange calendar and cross-check corporate actions. Establish a separate chronological test period and enough forecast dates to compare calibration. Price actual broker charges for two shares, and normalize recurring earnings and cash flow before drawing a valuation conclusion. A forecast backtest evaluates distributions and therefore does not measure the profit of a trading strategy.
+
+## Calibration and stress follow-up
+
+The dashboard build now exports [probability calibration](../reports/ADANIPOWER.NS/probability_calibration.csv) and [forecast regime scores](../reports/ADANIPOWER.NS/forecast_regimes.csv). Calibration uses fixed 20-point probability bins and shows the observation count, average forecast probability, and observed fraction of gains in each bin. Balanced accuracy averages recall for gains and for flat or falling outcomes. The predicted outcome is a gain when its estimated probability exceeds 50%.
+
+For the 90-session horizon with a 252-session fit, five historical bootstrap forecasts fell in the >60â€“80% gain bin. The mean predicted probability was 72.8% and two of the five outcomes rose. Balanced accuracy was 30% for the bootstrap and 66.7% for Nifty-informed GBM across eight origins. Three origins followed a negative 60-session Adani Power return and two followed high volatility. High volatility means the trailing 60-session standard deviation exceeded the 75th percentile of its values observed before that origin. Those counts are too small for stable regime comparisons. Both groups describe Adani Power conditions.
+
+The next fundamentals experiment needs dated historical filings and peer observations. Store the period end, public release timestamp, units, and source for each observation. Join each forecast origin to the latest figures published by that time. Predefine how to normalize EBITDA, calculate free cash flow and net debt, measure earnings growth, and compare peer valuation. Then compare a fundamentals model with the price-only forecasts on a separate chronological test set. The October 2026 filing used for the valuation discussion supplies a single snapshot. Actual transaction costs remain an input to a separate net-return analysis.

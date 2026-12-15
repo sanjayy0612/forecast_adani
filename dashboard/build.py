@@ -8,6 +8,7 @@ import pandas as pd
 import yaml
 from scipy import stats
 
+from quant_engine.backtesting.diagnostics import forecast_diagnostics
 from quant_engine.backtesting.walk_forward import summarize_walk_forward, walk_forward
 from quant_engine.risk.metrics import summarize_paths
 from quant_engine.simulation.models import (
@@ -105,6 +106,11 @@ def build():
         block_lengths=tuple(settings["block_lengths"]), benchmark_adjusted_close=benchmark,
         common_origins=True,
     )
+    calibration, regimes = forecast_diagnostics(scored, price)
+    report_dir = ROOT / "reports" / "ADANIPOWER.NS"
+    report_dir.mkdir(parents=True, exist_ok=True)
+    calibration.to_csv(report_dir / "probability_calibration.csv", index=False)
+    regimes.to_csv(report_dir / "forecast_regimes.csv", index=False)
     history = pd.DataFrame({
         "date": price.index, "price": price, "drawdown": drawdown, "daily": returns,
         "volume_z": bars.volume_zscore.replace([np.inf, -np.inf], np.nan),
